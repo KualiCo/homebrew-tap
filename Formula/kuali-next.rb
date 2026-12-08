@@ -5,21 +5,21 @@
 class KualiNext < Formula
   desc "Connect Kuali to your AI assistant (newest release, including release candidates)"
   homepage "https://github.com/kualico/kuali-connector"
-  version "1.1.0-rc2"
+  version "1.1.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0-rc2/kuali-darwin-amd64"
-      sha256 "a2950a8293cb66e8cc4a443404f4abe78a84866fbc1da4038fe3a495f0e394a5"
+      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0/kuali-darwin-amd64"
+      sha256 "c96a986ade04f94f33bc0faf4da32d450da7305437422c5d4c173f9915d948a1"
 
       define_method(:install) do
         bin.install "kuali-darwin-amd64" => "kuali"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0-rc2/kuali-darwin-arm64"
-      sha256 "8b07dedf3151e2c838a4d6382c247450e6509c20fe04d3470816577a3b8d5827"
+      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0/kuali-darwin-arm64"
+      sha256 "3adbb245a91812d55c641338474afe92f59b4767895987dbda6e25f3277bfdbe"
 
       define_method(:install) do
         bin.install "kuali-darwin-arm64" => "kuali"
@@ -29,15 +29,15 @@ class KualiNext < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0-rc2/kuali-linux-amd64"
-      sha256 "bfd485b71971c3716198f1d19bc58f09f82d7de5c282418f6d021fc3db359a76"
+      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0/kuali-linux-amd64"
+      sha256 "c5206bda451bb3d1c3b6778442ebe5881fc77e8b162e821ae02916a64063d612"
       define_method(:install) do
         bin.install "kuali-linux-amd64" => "kuali"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0-rc2/kuali-linux-arm64"
-      sha256 "8d3e883a152ad4a7e8d73f1b8632ac52a61b1893af3084884d4356e613ec6d6c"
+      url "https://github.com/kualico/kuali-connector/releases/download/v1.1.0/kuali-linux-arm64"
+      sha256 "25e6e452d5eeb347a49beb68fb24d92e415dbb2eed129bcbfb217d58fd01f0c7"
       define_method(:install) do
         bin.install "kuali-linux-arm64" => "kuali"
       end
